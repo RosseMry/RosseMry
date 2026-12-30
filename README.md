@@ -6,7 +6,7 @@
 <h3 align="center"> 👩‍💻 About me </h2>
 
 <p align="center">
-Hello, I'm Rosse — an aspiring Data Scientist.
+Hello, I'm Rosse
 
 -  🐍 Python · SQL · Machine Learning
 - 📊 Data Analytics · Data Visualization
